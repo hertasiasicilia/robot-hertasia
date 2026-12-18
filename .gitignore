@@ -5,3 +5,6 @@ log/
 *.db3
 .env
 .vscode/
+# Python cache
+__pycache__/
+*.py[cod]
